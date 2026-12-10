@@ -1,0 +1,22 @@
+preview,offset,Account_Domain,Account_Name,ComputerName,Creator_Process_ID,EventID,EventType,Keywords,LogName,Logon_ID,Message,New_Process_ID,New_Process_Name,OpCode,Process_Command_Line,RecordNumber,Security_ID,SourceName,TaskCategory,Token_Elevation_Type,Token_Elevation_Type_id,Type,action,app,body,date_hour,date_mday,date_minute,date_month,date_second,date_wday,date_year,date_zone,dest,dest_nt_domain,dest_nt_host,dvc,dvc_nt_host,eventtype,host,id,index,linecount,member_dn,member_id,member_nt_domain,name,object,product,punct,session_id,severity,severity_id,signature,signature_id,source,sourcetype,splunk_server,src,src_nt_domain,status,subject,tag,tag::eventtype,timeendpos,timestartpos,user,vendor,_bkt,_cd,_eventtype_color,_indextime,_pre_msg,_raw,_serial,_si,_sourcetype,_time,Exit_Status,Process_ID,Process_Name,Authentication_Package,Impersonation_Level,Key_Length,Logon_GUID,Logon_Process,Logon_Type,Package_Name__NTLM_only_,Source_Network_Address,Source_Port,Transited_Services,src_ip,src_port,tag::app,src_user,Creator_Process_Name,Mandatory_Label,Access_Mask,Access_Reasons,Accesses,Handle_ID,Object_Name,Object_Server,Object_Type,Privileges_Used_for_Access_Check,ReadData__or_ListDirectory_,Resource_Attributes,Restricted_SID_Count,Transaction_ID,privilege_id,vendor_privilege,query,QueryType,ClientIP,ResponseCode,base_domain,query_len,subdomain_len,suspicious_event,log_type
+False,50001,,,we3436srv.waynecorpinc.local,,DNS,0,,DNS,,"DNS query executed.
+
+Query Information:
+	Query Name:	google.com
+	Query Type:	A
+	Client IP:	192.168.1.25
+	Response Code:	NOERROR",,,Info,,50001,,Microsoft-Windows-DNS-Client,DNS Query,,,Information,success,dns,DNS query executed for google.com type A from 192.168.1.25,10,29,15,august,01,monday,2016,local,we3436srv.waynecorpinc.local,WAYNECORPINC,we3436srv.waynecorpinc.local,we3436srv,we3436srv,"['dns', 'dns_query', 'wineventlog', 'botsv1']",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,google.com,A,192.168.1.25,NOERROR,google.com,10,0,Rare Domain: google.com,DNS
+False,50002,,,wkstn01.waynecorpinc.local,,DNS,0,,DNS,,"DNS query executed.
+
+Query Information:
+	Query Name:	ajd92jd9d.com
+	Query Type:	A
+	Client IP:	192.168.1.77
+	Response Code:	NOERROR",,,Info,,50002,,Microsoft-Windows-DNS-Client,DNS Query,,,Information,success,dns,DNS query executed for ajd92jd9d.com type A from 192.168.1.77,10,29,17,august,12,monday,2016,local,wkstn01.waynecorpinc.local,WAYNECORPINC,wkstn01.waynecorpinc.local,wkstn01,wkstn01,"['dns', 'dns_query', 'suspicious', 'botsv1']",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,ajd92jd9d.com,A,192.168.1.77,NOERROR,ajd92jd9d.com,13,0,Rare Domain: ajd92jd9d.com,DNS
+False,50003,,,wkstn02.waynecorpinc.local,,DNS,0,,DNS,,"DNS query executed.
+
+Query Information:
+	Query Name:	c2.maliciousdomain.com
+	Query Type:	A
+	Client IP:	192.168.1.88
+	Response Code:	NOERROR",,,Info,,50003,,Microsoft-Windows-DNS-Client,DNS Query,,,Information,success,dns,DNS beaconing suspected for c2.maliciousdomain.com,10,29,20,august,30,monday,2016,local,wkstn02.waynecorpinc.local,WAYNECORPINC,wkstn02.waynecorpinc.local,wkstn02,wkstn02,"['dns', 'dns_beaconing', 'suspicious', 'botsv1']",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,c2.maliciousdomain.com,A,192.168.1.88,NOERROR,maliciousdomain.com,22,2,Rare Domain: maliciousdomain.com,DNS

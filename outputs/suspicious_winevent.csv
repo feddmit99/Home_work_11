@@ -1,0 +1,853 @@
+preview,offset,Account_Domain,Account_Name,ComputerName,Creator_Process_ID,EventID,EventType,Keywords,LogName,Logon_ID,Message,New_Process_ID,New_Process_Name,OpCode,Process_Command_Line,RecordNumber,Security_ID,SourceName,TaskCategory,Token_Elevation_Type,Token_Elevation_Type_id,Type,action,app,body,date_hour,date_mday,date_minute,date_month,date_second,date_wday,date_year,date_zone,dest,dest_nt_domain,dest_nt_host,dvc,dvc_nt_host,eventtype,host,id,index,linecount,member_dn,member_id,member_nt_domain,name,object,product,punct,session_id,severity,severity_id,signature,signature_id,source,sourcetype,splunk_server,src,src_nt_domain,status,subject,tag,tag::eventtype,timeendpos,timestartpos,user,vendor,_bkt,_cd,_eventtype_color,_indextime,_pre_msg,_raw,_serial,_si,_sourcetype,_time,Exit_Status,Process_ID,Process_Name,Authentication_Package,Impersonation_Level,Key_Length,Logon_GUID,Logon_Process,Logon_Type,Package_Name__NTLM_only_,Source_Network_Address,Source_Port,Transited_Services,src_ip,src_port,tag::app,src_user,Creator_Process_Name,Mandatory_Label,Access_Mask,Access_Reasons,Accesses,Handle_ID,Object_Name,Object_Server,Object_Type,Privileges_Used_for_Access_Check,ReadData__or_ListDirectory_,Resource_Attributes,Restricted_SID_Count,Transaction_ID,privilege_id,vendor_privilege,query,QueryType,ClientIP,ResponseCode,suspicious_event,log_type
+False,41160,WAYNECORPINC,we3436srv$,we3436srv.waynecorpinc.local,0xddc,4688,0,Audit Success,Security,0x3E7,"A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we3436srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0xf24
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xddc
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",0xf24,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,Info,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""",13605,NT AUTHORITY\SYSTEM,Microsoft Windows security auditing.,Process Creation,TokenElevationTypeDefault (1),1,Information,success,win:unknown,"A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we3436srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0xf24
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xddc
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",22,28,2,august,21,sunday,2016,local,we3436srv.waynecorpinc.local,WAYNECORPINC,we3436srv.waynecorpinc.local,we3436srv,we3436srv,"['windows_process_new', 'wineventlog_security', 'wineventlog_windows', 'winsec']",we3436srv,13605,botsv1,34,we3436srv$,NT AUTHORITY\SYSTEM,NT AUTHORITY\,A new process has been created,WinEventLog:Security,Windows,//_::_==___.====..=_===_=_____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,A new process has been created,4688,WinEventLog:Security,WinEventLog:Security,kraken.local,we3436srv.waynecorpinc.local,NT AUTHORITY,success,A new process has been created,"['execute', 'os', 'process', 'security', 'start', 'windows']","['execute', 'os', 'process', 'security', 'start', 'windows']",23,0,we3436srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:306077743,none,1473356281,"08/28/2016 22:02:21 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we3436srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=13605
+Keywords=Audit Success","08/28/2016 22:02:21 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we3436srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=13605
+Keywords=Audit Success
+Message=A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we3436srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0xf24
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xddc
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+",41160,"['kraken.local', 'botsv1']",WinEventLog:Security,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Process Creation (4688),WinEventLog
+False,41167,"['WAYNECORPINC', '-']","['we5689srv$', '-']",we5689srv.waynecorpinc.local,0x1b0,4688,0,Audit Success,Security,"['0x3E7', '0x0']","A new process has been created.
+
+Creator Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we5689srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x109c
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-MonitorNoHandle.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\System Mandatory Level
+	Creator Process ID:	0x1b0
+	Creator Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunkd.exe
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-MonitorNoHandle.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",0x109c,C:\Program Files\SplunkUniversalForwarder\bin\splunk-MonitorNoHandle.exe,Info,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-MonitorNoHandle.exe""",514700,"['NT AUTHORITY\\SYSTEM', 'NULL SID']",Microsoft Windows security auditing.,Process Creation,%%1936,,Information,success,win:unknown,"A new process has been created.
+
+Creator Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we5689srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x109c
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-MonitorNoHandle.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\System Mandatory Level
+	Creator Process ID:	0x1b0
+	Creator Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunkd.exe
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-MonitorNoHandle.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",22,28,2,august,20,sunday,2016,local,we5689srv.waynecorpinc.local,-,we5689srv.waynecorpinc.local,we5689srv,we5689srv,"['windows_process_new', 'wineventlog_security', 'wineventlog_windows', 'winsec']",we5689srv,514700,botsv1,42,"we5689srv$
+-","NT AUTHORITY\SYSTEM
+NULL SID",NT AUTHORITY\,A new process has been created,WinEventLog:Security,Windows,//_::_==___.====..=_===_=_____._:t_:tt_\t_:tt$t_:t,0x0,Information,0,A new process has been created,4688,WinEventLog:Security,WinEventLog:Security,kraken.local,we5689srv.waynecorpinc.local,WAYNECORPINC,success,A new process has been created,"['execute', 'os', 'process', 'security', 'start', 'windows']","['execute', 'os', 'process', 'security', 'start', 'windows']",23,0,-,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:396186291,none,1473357686,"08/28/2016 22:02:20 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we5689srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=514700
+Keywords=Audit Success","08/28/2016 22:02:20 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we5689srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=514700
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we5689srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x109c
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-MonitorNoHandle.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\System Mandatory Level
+	Creator Process ID:	0x1b0
+	Creator Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunkd.exe
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-MonitorNoHandle.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+",41167,"['kraken.local', 'botsv1']",WinEventLog:Security,,,,,,,,,,,,,,,,,,we5689srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunkd.exe,Mandatory Label\System Mandatory Level,,,,,,,,,,,,,,,,,,,Process Creation (4688),WinEventLog
+False,41169,WAYNECORPINC,we3652srv$,we3652srv.waynecorpinc.local,0xddc,4688,0,Audit Success,Security,0x3E7,"A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we3652srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0x97c
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xddc
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",0x97c,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,Info,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""",25219,NT AUTHORITY\SYSTEM,Microsoft Windows security auditing.,Process Creation,TokenElevationTypeDefault (1),1,Information,success,win:unknown,"A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we3652srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0x97c
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xddc
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",22,28,2,august,20,sunday,2016,local,we3652srv.waynecorpinc.local,WAYNECORPINC,we3652srv.waynecorpinc.local,we3652srv,we3652srv,"['windows_process_new', 'wineventlog_security', 'wineventlog_windows', 'winsec']",we3652srv,25219,botsv1,34,we3652srv$,NT AUTHORITY\SYSTEM,NT AUTHORITY\,A new process has been created,WinEventLog:Security,Windows,//_::_==___.====..=_===_=_____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,A new process has been created,4688,WinEventLog:Security,WinEventLog:Security,kraken.local,we3652srv.waynecorpinc.local,NT AUTHORITY,success,A new process has been created,"['execute', 'os', 'process', 'security', 'start', 'windows']","['execute', 'os', 'process', 'security', 'start', 'windows']",23,0,we3652srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:220111591,none,1473354919,"08/28/2016 22:02:20 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we3652srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=25219
+Keywords=Audit Success","08/28/2016 22:02:20 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we3652srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=25219
+Keywords=Audit Success
+Message=A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we3652srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0x97c
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xddc
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+",41169,"['kraken.local', 'botsv1']",WinEventLog:Security,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Process Creation (4688),WinEventLog
+False,41171,WAYNECORPINC,we7006srv$,we7006srv.waynecorpinc.local,0xc24,4688,0,Audit Success,Security,0x3E7,"A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7006srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0xc98
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xc24
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",0xc98,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,Info,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""",30432,NT AUTHORITY\SYSTEM,Microsoft Windows security auditing.,Process Creation,TokenElevationTypeDefault (1),1,Information,success,win:unknown,"A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7006srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0xc98
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xc24
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",22,28,2,august,19,sunday,2016,local,we7006srv.waynecorpinc.local,WAYNECORPINC,we7006srv.waynecorpinc.local,we7006srv,we7006srv,"['windows_process_new', 'wineventlog_security', 'wineventlog_windows', 'winsec']",we7006srv,30432,botsv1,34,we7006srv$,NT AUTHORITY\SYSTEM,NT AUTHORITY\,A new process has been created,WinEventLog:Security,Windows,//_::_==___.====..=_===_=_____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,A new process has been created,4688,WinEventLog:Security,WinEventLog:Security,kraken.local,we7006srv.waynecorpinc.local,NT AUTHORITY,success,A new process has been created,"['execute', 'os', 'process', 'security', 'start', 'windows']","['execute', 'os', 'process', 'security', 'start', 'windows']",23,0,we7006srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:668702614,none,1473361942,"08/28/2016 22:02:19 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we7006srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=30432
+Keywords=Audit Success","08/28/2016 22:02:19 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we7006srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=30432
+Keywords=Audit Success
+Message=A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we7006srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0xc98
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xc24
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+",41171,"['kraken.local', 'botsv1']",WinEventLog:Security,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Process Creation (4688),WinEventLog
+False,41172,"['WAYNECORPINC', '-']","['we8229srv$', '-']",we8229srv.waynecorpinc.local,0x1b0,4688,0,Audit Success,Security,"['0x3E7', '0x0']","A new process has been created.
+
+Creator Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8229srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x1368
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\System Mandatory Level
+	Creator Process ID:	0x1b0
+	Creator Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunkd.exe
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",0x1368,C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,Info,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe""",519520,"['NT AUTHORITY\\SYSTEM', 'NULL SID']",Microsoft Windows security auditing.,Process Creation,%%1936,,Information,success,win:unknown,"A new process has been created.
+
+Creator Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8229srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x1368
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\System Mandatory Level
+	Creator Process ID:	0x1b0
+	Creator Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunkd.exe
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",22,28,2,august,19,sunday,2016,local,we8229srv.waynecorpinc.local,-,we8229srv.waynecorpinc.local,we8229srv,we8229srv,"['windows_process_new', 'wineventlog_security', 'wineventlog_windows', 'winsec']",we8229srv,519520,botsv1,42,"we8229srv$
+-","NT AUTHORITY\SYSTEM
+NULL SID",NT AUTHORITY\,A new process has been created,WinEventLog:Security,Windows,//_::_==___.====..=_===_=_____._:t_:tt_\t_:tt$t_:t,0x0,Information,0,A new process has been created,4688,WinEventLog:Security,WinEventLog:Security,kraken.local,we8229srv.waynecorpinc.local,WAYNECORPINC,success,A new process has been created,"['execute', 'os', 'process', 'security', 'start', 'windows']","['execute', 'os', 'process', 'security', 'start', 'windows']",23,0,-,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:650630561,none,1473361662,"08/28/2016 22:02:19 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we8229srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=519520
+Keywords=Audit Success","08/28/2016 22:02:19 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we8229srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=519520
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8229srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0x1368
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\System Mandatory Level
+	Creator Process ID:	0x1b0
+	Creator Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunkd.exe
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+",41172,"['kraken.local', 'botsv1']",WinEventLog:Security,,,,,,,,,,,,,,,,,,we8229srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunkd.exe,Mandatory Label\System Mandatory Level,,,,,,,,,,,,,,,,,,,Process Creation (4688),WinEventLog
+False,41173,"['WAYNECORPINC', '-']","['we8592srv$', '-']",we8592srv.waynecorpinc.local,0x1b0,4688,0,Audit Success,Security,"['0x3E7', '0x0']","A new process has been created.
+
+Creator Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8592srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0xfe0
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\System Mandatory Level
+	Creator Process ID:	0x1b0
+	Creator Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunkd.exe
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",0xfe0,C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,Info,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe""",518754,"['NT AUTHORITY\\SYSTEM', 'NULL SID']",Microsoft Windows security auditing.,Process Creation,%%1936,,Information,success,win:unknown,"A new process has been created.
+
+Creator Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8592srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0xfe0
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\System Mandatory Level
+	Creator Process ID:	0x1b0
+	Creator Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunkd.exe
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",22,28,2,august,19,sunday,2016,local,we8592srv.waynecorpinc.local,-,we8592srv.waynecorpinc.local,we8592srv,we8592srv,"['windows_process_new', 'wineventlog_security', 'wineventlog_windows', 'winsec']",we8592srv,518754,botsv1,42,"we8592srv$
+-","NT AUTHORITY\SYSTEM
+NULL SID",NT AUTHORITY\,A new process has been created,WinEventLog:Security,Windows,//_::_==___.====..=_===_=_____._:t_:tt_\t_:tt$t_:t,0x0,Information,0,A new process has been created,4688,WinEventLog:Security,WinEventLog:Security,kraken.local,we8592srv.waynecorpinc.local,WAYNECORPINC,success,A new process has been created,"['execute', 'os', 'process', 'security', 'start', 'windows']","['execute', 'os', 'process', 'security', 'start', 'windows']",23,0,-,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:604081370,none,1473360935,"08/28/2016 22:02:19 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we8592srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=518754
+Keywords=Audit Success","08/28/2016 22:02:19 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we8592srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=518754
+Keywords=Audit Success
+Message=A new process has been created.
+
+Creator Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we8592srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Target Subject:
+	Security ID:		NULL SID
+	Account Name:		-
+	Account Domain:		-
+	Logon ID:		0x0
+
+Process Information:
+	New Process ID:		0xfe0
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe
+	Token Elevation Type:	%%1936
+	Mandatory Label:		Mandatory Label\System Mandatory Level
+	Creator Process ID:	0x1b0
+	Creator Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunkd.exe
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+",41173,"['kraken.local', 'botsv1']",WinEventLog:Security,,,,,,,,,,,,,,,,,,we8592srv$,C:\Program Files\SplunkUniversalForwarder\bin\splunkd.exe,Mandatory Label\System Mandatory Level,,,,,,,,,,,,,,,,,,,Process Creation (4688),WinEventLog
+False,41176,WAYNECORPINC,we9054srv$,we9054srv.waynecorpinc.local,0xc24,4688,0,Audit Success,Security,0x3E7,"A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9054srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0xd8c
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xc24
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe"" --ps2
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",0xd8c,C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe,Info,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe"" --ps2",36367,NT AUTHORITY\SYSTEM,Microsoft Windows security auditing.,Process Creation,TokenElevationTypeDefault (1),1,Information,success,win:unknown,"A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9054srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0xd8c
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xc24
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe"" --ps2
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",22,28,2,august,18,sunday,2016,local,we9054srv.waynecorpinc.local,WAYNECORPINC,we9054srv.waynecorpinc.local,we9054srv,we9054srv,"['windows_process_new', 'wineventlog_security', 'wineventlog_windows', 'winsec']",we9054srv,36367,botsv1,34,we9054srv$,NT AUTHORITY\SYSTEM,NT AUTHORITY\,A new process has been created,WinEventLog:Security,Windows,//_::_==___.====..=_===_=_____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,A new process has been created,4688,WinEventLog:Security,WinEventLog:Security,kraken.local,we9054srv.waynecorpinc.local,NT AUTHORITY,success,A new process has been created,"['execute', 'os', 'process', 'security', 'start', 'windows']","['execute', 'os', 'process', 'security', 'start', 'windows']",23,0,we9054srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:784608868,none,1473363766,"08/28/2016 22:02:18 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we9054srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=36367
+Keywords=Audit Success","08/28/2016 22:02:18 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we9054srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=36367
+Keywords=Audit Success
+Message=A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we9054srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0xd8c
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xc24
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-powershell.exe"" --ps2
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+",41176,"['kraken.local', 'botsv1']",WinEventLog:Security,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Process Creation (4688),WinEventLog
+False,41179,WAYNECORPINC,we2419srv$,we2419srv.waynecorpinc.local,0xddc,4688,0,Audit Success,Security,0x3E7,"A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we2419srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0xdf8
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xddc
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",0xdf8,C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe,Info,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""",18754,NT AUTHORITY\SYSTEM,Microsoft Windows security auditing.,Process Creation,TokenElevationTypeDefault (1),1,Information,success,win:unknown,"A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we2419srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0xdf8
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xddc
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",22,28,2,august,18,sunday,2016,local,we2419srv.waynecorpinc.local,WAYNECORPINC,we2419srv.waynecorpinc.local,we2419srv,we2419srv,"['windows_process_new', 'wineventlog_security', 'wineventlog_windows', 'winsec']",we2419srv,18754,botsv1,34,we2419srv$,NT AUTHORITY\SYSTEM,NT AUTHORITY\,A new process has been created,WinEventLog:Security,Windows,//_::_==___.====..=_===_=_____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,A new process has been created,4688,WinEventLog:Security,WinEventLog:Security,kraken.local,we2419srv.waynecorpinc.local,NT AUTHORITY,success,A new process has been created,"['execute', 'os', 'process', 'security', 'start', 'windows']","['execute', 'os', 'process', 'security', 'start', 'windows']",23,0,we2419srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:234033502,none,1473355137,"08/28/2016 22:02:18 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we2419srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=18754
+Keywords=Audit Success","08/28/2016 22:02:18 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we2419srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=18754
+Keywords=Audit Success
+Message=A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we2419srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0xdf8
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xddc
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-winprintmon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+",41179,"['kraken.local', 'botsv1']",WinEventLog:Security,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Process Creation (4688),WinEventLog
+False,41191,WAYNECORPINC,we3134srv$,we3134srv.waynecorpinc.local,0xc24,4688,0,Audit Success,Security,0x3E7,"A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we3134srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0xa78
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xc24
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",0xa78,C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe,Info,"""C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe""",33975,NT AUTHORITY\SYSTEM,Microsoft Windows security auditing.,Process Creation,TokenElevationTypeDefault (1),1,Information,success,win:unknown,"A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we3134srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0xa78
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xc24
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.",22,28,2,august,17,sunday,2016,local,we3134srv.waynecorpinc.local,WAYNECORPINC,we3134srv.waynecorpinc.local,we3134srv,we3134srv,"['windows_process_new', 'wineventlog_security', 'wineventlog_windows', 'winsec']",we3134srv,33975,botsv1,34,we3134srv$,NT AUTHORITY\SYSTEM,NT AUTHORITY\,A new process has been created,WinEventLog:Security,Windows,//_::_==___.====..=_===_=_____.:t_:tt_\t_:tt$t_:tt,0x3E7,Information,0,A new process has been created,4688,WinEventLog:Security,WinEventLog:Security,kraken.local,we3134srv.waynecorpinc.local,NT AUTHORITY,success,A new process has been created,"['execute', 'os', 'process', 'security', 'start', 'windows']","['execute', 'os', 'process', 'security', 'start', 'windows']",23,0,we3134srv$,Microsoft,botsv1~59~25FE58F7-C438-478E-AC42-625F7A4D81D6,59:205626455,none,1473354691,"08/28/2016 22:02:17 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we3134srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=33975
+Keywords=Audit Success","08/28/2016 22:02:17 PM
+LogName=Security
+SourceName=Microsoft Windows security auditing.
+EventCode=4688
+EventType=0
+Type=Information
+ComputerName=we3134srv.waynecorpinc.local
+TaskCategory=Process Creation
+OpCode=Info
+RecordNumber=33975
+Keywords=Audit Success
+Message=A new process has been created.
+
+Subject:
+	Security ID:		NT AUTHORITY\SYSTEM
+	Account Name:		we3134srv$
+	Account Domain:		WAYNECORPINC
+	Logon ID:		0x3E7
+
+Process Information:
+	New Process ID:		0xa78
+	New Process Name:	C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe
+	Token Elevation Type:	TokenElevationTypeDefault (1)
+	Creator Process ID:	0xc24
+	Process Command Line:	""C:\Program Files\SplunkUniversalForwarder\bin\splunk-admon.exe""
+
+Token Elevation Type indicates the type of token that was assigned to the new process in accordance with User Account Control policy.
+
+Type 1 is a full token with no privileges removed or groups disabled.  A full token is only used if User Account Control is disabled or if the user is the built-in Administrator account or a service account.
+
+Type 2 is an elevated token with no privileges removed or groups disabled.  An elevated token is used when User Account Control is enabled and the user chooses to start the program using Run as administrator.  An elevated token is also used when an application is configured to always require administrative privilege or to always require maximum privilege, and the user is a member of the Administrators group.
+
+Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
+",41191,"['kraken.local', 'botsv1']",WinEventLog:Security,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Process Creation (4688),WinEventLog

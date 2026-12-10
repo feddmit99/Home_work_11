@@ -1,0 +1,4 @@
+suspicious_event,count,log_type
+Rare Domain: google.com,1,DNS
+Rare Domain: ajd92jd9d.com,1,DNS
+Rare Domain: maliciousdomain.com,1,DNS

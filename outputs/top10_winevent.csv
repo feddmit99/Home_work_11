@@ -1,0 +1,2 @@
+suspicious_event,count,log_type
+Process Creation (4688),9,WinEventLog
